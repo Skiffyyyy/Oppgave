@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .gropu{
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+
+    }
+</style>
+<body>
+    
+    <div class="gropu">
+        <div>Once, there was a </div>
+        <div id="words"> ___</div>
+        <div id="words"> ___</div>
+        <div>that</div>
+        <div id="words">___</div>
+        <div>in the</div>
+        <div id="words">___</div>
+        <div>-</div>
+        <div>and great things happend. THE END!</div>
+    </div>
+    
+    <div class="buttons">
+        <button onclick="changeword(this.innerHTML)">Cat</button>
+        <button onclick="changeword(this.innerHTML)">Red</button>
+        <button onclick="changeword(this.innerHTML)">Man</button>
+        <button onclick="changeword(this.innerHTML)">Pool</button>
+        <button onclick="changeword(this.innerHTML)">Jumped</button>
+        <button onclick="changeword(this.innerHTML)">Stared</button>
+        <button onclick="changeword(this.innerHTML)">Green</button>
+        <button onclick="changeword(this.innerHTML)">wall</button>
+    </div>
+    <script>
+        //Model
+        let newword = '';
+
+        
+        //Controller
+        function changeword(newword){
+            document.getElementById('words').innerHTML += newword;
+        }
+
+    </script>
+
+
+
+</body>
+</html>
